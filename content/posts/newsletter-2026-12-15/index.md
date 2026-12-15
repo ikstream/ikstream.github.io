@@ -1,6 +1,6 @@
 ---
 date: '2026-12-12T18:00:31Z'
-draft: true
+draft: false
 title: 'Newsletter 2026-12-12'
 toc: false
 tags: [newsletter articles blogs]
