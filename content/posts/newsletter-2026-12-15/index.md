@@ -1,7 +1,13 @@
 ---
+<<<<<<< Updated upstream
 date: '2026-12-12T18:00:31Z'
 draft: false
 title: 'Newsletter 2026-12-12'
+=======
+date: '2026-12-15T05:00:31Z'
+draft: true
+title: 'Newsletter 2026-12-15'
+>>>>>>> Stashed changes
 toc: false
 tags: [newsletter articles blogs]
 ---
